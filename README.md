@@ -8,6 +8,8 @@ four moves, level, IVs and EVs, and save the team to your account.
 
 Built with HTML, CSS, JavaScript, JSON, PHP 8 and MySQL.
 
+**Documentation:** [User Manual](docs/USER_MANUAL.md) · [Technical Manual](docs/TECHNICAL_MANUAL.md)
+
 ## Pages
 
 | Page | File | What it does |
